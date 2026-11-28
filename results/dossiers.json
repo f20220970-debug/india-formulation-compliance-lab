@@ -1,0 +1,231 @@
+{
+  "ascorbic acid": {
+    "inci": "Ascorbic Acid",
+    "does": "antioxidant, pigmentation, collagen support",
+    "mechanism": "donates electrons to quench reactive oxygen species, and is a cofactor for the prolyl and lysyl hydroxylases that crosslink collagen. Also interferes with tyrosinase. The same electron-donating chemistry that makes it useful is what makes it unstable: it is a reducing agent sitting in an oxidising environment.",
+    "typical_pct": [
+      5.0,
+      20.0
+    ],
+    "ph_window": [
+      2.5,
+      3.5
+    ],
+    "forms": [
+      {
+        "inci": "Ascorbic Acid",
+        "note": "L-AA, the form with the human efficacy data behind it, and the least stable",
+        "stability": "poor",
+        "needs_conversion": false
+      },
+      {
+        "inci": "3-O-Ethyl Ascorbic Acid",
+        "note": "ether at C3 blocks the oxidation site; stable near neutral pH, converts in skin",
+        "stability": "good",
+        "needs_conversion": true
+      },
+      {
+        "inci": "Sodium Ascorbyl Phosphate",
+        "note": "phosphate ester, stable at pH 6-7, needs phosphatase cleavage in skin",
+        "stability": "good",
+        "needs_conversion": true
+      },
+      {
+        "inci": "Ascorbyl Tetraisopalmitate",
+        "note": "oil-soluble, for anhydrous and emulsion systems",
+        "stability": "good",
+        "needs_conversion": true
+      }
+    ],
+    "routes": [
+      {
+        "name": "oxidation",
+        "trigger": "dissolved oxygen, and metal ions catalyse it hard",
+        "counters": [
+          "chelator (disodium EDTA, phytic acid) to sequester Cu and Fe",
+          "antioxidant partner: tocopherol plus ferulic acid is the classic pairing, and ferulic also drops the pH",
+          "airless or single-dose packaging; headspace is the enemy",
+          "nitrogen sparge on the water phase"
+        ],
+        "visible_as": "yellow to brown discolouration, then loss of assay"
+      },
+      {
+        "name": "hydrolysis above its pKa",
+        "trigger": "pH above about 3.5, where the ascorbate anion dominates",
+        "counters": [
+          "hold pH 2.5-3.5",
+          "use a derivative if the base must sit near neutral, which is the usual reason a formula goes to EAA"
+        ],
+        "visible_as": "assay drop with no colour change at first"
+      },
+      {
+        "name": "photodegradation",
+        "trigger": "UV and visible light",
+        "counters": [
+          "opaque or amber primary pack",
+          "avoid clear droppers"
+        ],
+        "visible_as": "faster browning in a window-tested sample"
+      }
+    ],
+    "formulator_note": "A 15% L-AA serum is a stability project, not a formulation. Most briefs that say 'vitamin C' are better served by a derivative, and the honest trade is proven efficacy against shelf life."
+  },
+  "retinol": {
+    "inci": "Retinol",
+    "does": "photoageing, texture, acne",
+    "mechanism": "a prodrug. Retinol oxidises to retinaldehyde, then to retinoic acid, which is what binds the nuclear retinoic acid receptors. Each conversion step loses material, which is why potency and irritation both climb as you move along that chain.",
+    "typical_pct": [
+      0.1,
+      1.0
+    ],
+    "ph_window": [
+      5.0,
+      6.5
+    ],
+    "forms": [
+      {
+        "inci": "Retinyl Palmitate",
+        "note": "ester, two conversions away, weakest",
+        "stability": "good",
+        "needs_conversion": true
+      },
+      {
+        "inci": "Retinol",
+        "note": "one step from retinaldehyde, the industry default",
+        "stability": "poor",
+        "needs_conversion": true
+      },
+      {
+        "inci": "Retinal",
+        "note": "retinaldehyde, one step from the acid, faster acting",
+        "stability": "poor",
+        "needs_conversion": true
+      },
+      {
+        "inci": "Hydroxypinacolone Retinoate",
+        "note": "an ester of retinoic acid that binds the receptor without conversion",
+        "stability": "moderate",
+        "needs_conversion": false
+      }
+    ],
+    "routes": [
+      {
+        "name": "photodegradation and isomerisation",
+        "trigger": "UV and visible light acting on the conjugated polyene chain",
+        "counters": [
+          "opaque airless packaging, always",
+          "encapsulation: polymer, liposomal or cyclodextrin",
+          "antioxidant in the oil phase, BHT or tocopherol"
+        ],
+        "visible_as": "loss of potency with no visible change, which is the problem"
+      },
+      {
+        "name": "oxidation",
+        "trigger": "oxygen across the same polyene chain",
+        "counters": [
+          "airless pump rather than a jar",
+          "antioxidant package",
+          "nitrogen headspace on fill"
+        ],
+        "visible_as": "yellowing and a characteristic rancid note"
+      },
+      {
+        "name": "acid degradation",
+        "trigger": "pH below about 5",
+        "counters": [
+          "hold pH 5-6.5",
+          "never co-formulate with a free-acid exfoliant: the acid stage destroys the retinoid and the irritation stacks"
+        ],
+        "visible_as": "assay loss within weeks"
+      }
+    ],
+    "formulator_note": "EU 2024/996 caps retinol at 0.3% leave-on. A brand shipping 0.5% in India has a formula it cannot export without reopening the brief, and encapsulated systems are how most people buy back the stability they lose at lower concentrations."
+  },
+  "niacinamide": {
+    "inci": "Niacinamide",
+    "does": "barrier, sebum, pigmentation, redness",
+    "mechanism": "precursor to NAD+ and NADP+, so it feeds the cofactor pool that ceramide synthesis runs on; separately it blocks melanosome transfer from melanocytes to keratinocytes, which is why it lightens without inhibiting tyrosinase.",
+    "typical_pct": [
+      2.0,
+      10.0
+    ],
+    "ph_window": [
+      5.0,
+      7.0
+    ],
+    "forms": [
+      {
+        "inci": "Niacinamide",
+        "note": "one form, water soluble, cheap, robust",
+        "stability": "good",
+        "needs_conversion": false
+      }
+    ],
+    "routes": [
+      {
+        "name": "hydrolysis to nicotinic acid",
+        "trigger": "pH outside roughly 5-7, accelerated by heat",
+        "counters": [
+          "hold pH 5-7",
+          "do not park it in a pH 3 acid serum and call the flushing an interaction with vitamin C"
+        ],
+        "visible_as": "transient flushing on application; nicotinic acid is a vasodilator"
+      }
+    ],
+    "formulator_note": "The most forgiving active in common use, which is why it ends up in everything. The vitamin-C incompatibility story is a pH story: the two want incompatible pH windows, so one of them is always compromised. The room-temperature redox complex people cite is not the usual mechanism."
+  },
+  "salicylic acid": {
+    "inci": "Salicylic Acid",
+    "does": "keratolytic, comedolytic, anti-inflammatory",
+    "mechanism": "lipophilic beta-hydroxy acid, so it partitions into sebum and works inside the follicle rather than only on the surface. Only the un-ionised free acid crosses lipid; with a pKa near 2.97 the free-acid fraction collapses as pH rises.",
+    "typical_pct": [
+      0.5,
+      2.0
+    ],
+    "ph_window": [
+      3.0,
+      4.0
+    ],
+    "forms": [
+      {
+        "inci": "Salicylic Acid",
+        "note": "free acid, the active form",
+        "stability": "good",
+        "needs_conversion": false
+      },
+      {
+        "inci": "Sodium Salicylate",
+        "note": "salt, far more soluble, far less active at skin pH",
+        "stability": "good",
+        "needs_conversion": false
+      },
+      {
+        "inci": "Capryloyl Salicylic Acid",
+        "note": "lipophilic derivative, gentler",
+        "stability": "good",
+        "needs_conversion": true
+      }
+    ],
+    "routes": [
+      {
+        "name": "ionisation, not degradation",
+        "trigger": "pH above about 4: the molecule is still there and no longer working",
+        "counters": [
+          "hold pH 3-4 and state it",
+          "an assay result will look perfect while the product does nothing, so pH is the specification that matters"
+        ],
+        "visible_as": "nothing visible at all"
+      },
+      {
+        "name": "recrystallisation",
+        "trigger": "poor solvency, cold storage",
+        "counters": [
+          "adequate glycol or alcohol solvency",
+          "freeze-thaw cycling before sign-off"
+        ],
+        "visible_as": "gritty feel, visible crystals"
+      }
+    ],
+    "formulator_note": "IS 4707 allows 2% on the face, 0.5% in a body lotion since 2025, and 3% in rinse-off hair. A face serum at exactly 2% is legal with zero headroom, which makes dispensing tolerance a compliance question."
+  }
+}

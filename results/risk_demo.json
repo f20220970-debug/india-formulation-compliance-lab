@@ -1,0 +1,48 @@
+[
+  {
+    "ingredient": "Ascorbic Acid",
+    "route": "oxidation",
+    "score": 7,
+    "trigger": "dissolved oxygen, and metal ions catalyse it hard",
+    "missing": [
+      "no chelator",
+      "no antioxidant partner",
+      "packaging not airless/opaque"
+    ],
+    "visible_as": "yellow to brown discolouration, then loss of assay",
+    "counters": [
+      "chelator (disodium EDTA, phytic acid) to sequester Cu and Fe",
+      "antioxidant partner: tocopherol plus ferulic acid is the classic pairing, and ferulic also drops the pH",
+      "airless or single-dose packaging; headspace is the enemy",
+      "nitrogen sparge on the water phase"
+    ]
+  },
+  {
+    "ingredient": "Ascorbic Acid",
+    "route": "photodegradation",
+    "score": 4,
+    "trigger": "UV and visible light",
+    "missing": [
+      "packaging not opaque"
+    ],
+    "visible_as": "faster browning in a window-tested sample",
+    "counters": [
+      "opaque or amber primary pack",
+      "avoid clear droppers"
+    ]
+  },
+  {
+    "ingredient": "Niacinamide",
+    "route": "hydrolysis to nicotinic acid",
+    "score": 3,
+    "trigger": "pH outside roughly 5-7, accelerated by heat",
+    "missing": [
+      "pH 3.2 is outside 5.0-7.0"
+    ],
+    "visible_as": "transient flushing on application; nicotinic acid is a vasodilator",
+    "counters": [
+      "hold pH 5-7",
+      "do not park it in a pH 3 acid serum and call the flushing an interaction with vitamin C"
+    ]
+  }
+]

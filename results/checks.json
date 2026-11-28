@@ -1,0 +1,148 @@
+[
+  {
+    "formula": "BHA clarifying serum, 2%",
+    "category": "face_serum",
+    "ph": 3.5,
+    "sellable_in_india": true,
+    "sellable_in_eu": true,
+    "blocked_india": [],
+    "blocked_eu": [],
+    "formulation_findings": [
+      "[ph_conflict] Niacinamide: formula sits at pH 3.5; this works at pH 5.0-7.0. hydrolyses to nicotinic acid, a flushing agent, outside roughly pH 5-7; the niacinamide-plus-vitamin-C flushing claim comes from this, not from a redox reaction at normal temperatures"
+    ],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Retinol night serum, 0.5%",
+    "category": "face_serum",
+    "ph": 5.5,
+    "sellable_in_india": true,
+    "sellable_in_eu": false,
+    "blocked_india": [],
+    "blocked_eu": [
+      "[blocked] Retinol: 0.5% exceeds the 0.3% limit (leave-on and rinse-off; label must read 'Contains Vitamin A. Consider your daily intake before use.')"
+    ],
+    "formulation_findings": [],
+    "unknown_ingredients": [],
+    "unchecked": [
+      "[unchecked] Retinol: no limit found in the sources checked -- read the full standard before clearing this at 0.5%"
+    ]
+  },
+  {
+    "formula": "Brightening serum, alpha-arbutin 2%",
+    "category": "face_serum",
+    "ph": 5.0,
+    "sellable_in_india": true,
+    "sellable_in_eu": true,
+    "blocked_india": [],
+    "blocked_eu": [],
+    "formulation_findings": [],
+    "unknown_ingredients": [],
+    "unchecked": [
+      "[unchecked] Alpha-Arbutin: no limit found in the sources checked -- read the full standard before clearing this at 2.0%"
+    ]
+  },
+  {
+    "formula": "Vitamin C serum, 15%",
+    "category": "face_serum",
+    "ph": 3.2,
+    "sellable_in_india": true,
+    "sellable_in_eu": true,
+    "blocked_india": [],
+    "blocked_eu": [],
+    "formulation_findings": [
+      "[ph_conflict] Niacinamide: formula sits at pH 3.2; this works at pH 5.0-7.0. hydrolyses to nicotinic acid, a flushing agent, outside roughly pH 5-7; the niacinamide-plus-vitamin-C flushing claim comes from this, not from a redox reaction at normal temperatures",
+      "[pair] Ascorbic Acid + Niacinamide: needs pH 2.5-3.5 against pH 5-7: no single pH suits both, so one of the two is always working outside its window"
+    ],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Gentle AHA resurfacing serum",
+    "category": "face_serum",
+    "ph": 3.8,
+    "sellable_in_india": true,
+    "sellable_in_eu": true,
+    "blocked_india": [],
+    "blocked_eu": [],
+    "formulation_findings": [
+      "[ph_conflict] Niacinamide: formula sits at pH 3.8; this works at pH 5.0-7.0. hydrolyses to nicotinic acid, a flushing agent, outside roughly pH 5-7; the niacinamide-plus-vitamin-C flushing claim comes from this, not from a redox reaction at normal temperatures"
+    ],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Mattifying gel sunscreen SPF 50",
+    "category": "face_sunscreen",
+    "ph": 5.5,
+    "sellable_in_india": true,
+    "sellable_in_eu": true,
+    "blocked_india": [],
+    "blocked_eu": [],
+    "formulation_findings": [],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Anti-dandruff scalp serum",
+    "category": "scalp_serum",
+    "ph": 5.0,
+    "sellable_in_india": false,
+    "sellable_in_eu": true,
+    "blocked_india": [
+      "[blocked] Climbazole: 0.4% exceeds the 0.2% limit (leave-on products)"
+    ],
+    "blocked_eu": [],
+    "formulation_findings": [
+      "[ph_conflict] Salicylic Acid: formula sits at pH 5.0; this works at pH 3.0-4.0. pKa approx 2.97, so the free acid dominates below pH 4; formulating much above that trades efficacy for comfort"
+    ],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Salicylic body lotion, 1%",
+    "category": "body_lotion",
+    "ph": 4.0,
+    "sellable_in_india": false,
+    "sellable_in_eu": true,
+    "blocked_india": [
+      "[blocked] Salicylic Acid: 1.0% exceeds the 0.5% limit (0.5% limit newly added in the 2025 edition; also eyeshadow, mascara, eyeliner, lipstick, roll-on deodorant)"
+    ],
+    "blocked_eu": [],
+    "formulation_findings": [
+      "[ph_conflict] Niacinamide: formula sits at pH 4.0; this works at pH 5.0-7.0. hydrolyses to nicotinic acid, a flushing agent, outside roughly pH 5-7; the niacinamide-plus-vitamin-C flushing claim comes from this, not from a redox reaction at normal temperatures"
+    ],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Legacy preserved cream",
+    "category": "face_cream",
+    "ph": 5.5,
+    "sellable_in_india": false,
+    "sellable_in_eu": true,
+    "blocked_india": [
+      "[blocked] parabens (total): 0.90% exceeds the 0.8% total-paraben limit",
+      "[blocked] butyl- + propylparaben: 0.20% exceeds the 0.14% combined limit"
+    ],
+    "blocked_eu": [],
+    "formulation_findings": [],
+    "unknown_ingredients": [],
+    "unchecked": []
+  },
+  {
+    "formula": "Rinse-off scalp treatment",
+    "category": "rinse_off_hair",
+    "ph": 5.0,
+    "sellable_in_india": true,
+    "sellable_in_eu": true,
+    "blocked_india": [],
+    "blocked_eu": [],
+    "formulation_findings": [
+      "[ph_conflict] Salicylic Acid: formula sits at pH 5.0; this works at pH 3.0-4.0. pKa approx 2.97, so the free acid dominates below pH 4; formulating much above that trades efficacy for comfort"
+    ],
+    "unknown_ingredients": [],
+    "unchecked": []
+  }
+]

@@ -1,0 +1,119 @@
+{
+  "formula": "Vitamin C serum, 15%",
+  "conditions": [
+    {
+      "name": "accelerated",
+      "temperature_c": 40,
+      "humidity_rh": "75% RH",
+      "timepoints_weeks": [
+        2,
+        4,
+        8,
+        12
+      ],
+      "catches": "chemical degradation and most emulsion instability, fast"
+    },
+    {
+      "name": "intermediate",
+      "temperature_c": 30,
+      "humidity_rh": "65% RH",
+      "timepoints_weeks": [
+        4,
+        12,
+        26
+      ],
+      "catches": "the arm that matters for an Indian supply chain, where 30 C is ambient for much of the year"
+    },
+    {
+      "name": "real-time",
+      "temperature_c": 25,
+      "humidity_rh": "60% RH",
+      "timepoints_weeks": [
+        12,
+        26,
+        52,
+        78
+      ],
+      "catches": "the only arm that supports a shelf-life claim"
+    },
+    {
+      "name": "cold",
+      "temperature_c": 4,
+      "humidity_rh": "ambient",
+      "timepoints_weeks": [
+        4,
+        12
+      ],
+      "catches": "recrystallisation and thickener collapse, which heat hides"
+    },
+    {
+      "name": "photostability",
+      "temperature_c": 25,
+      "humidity_rh": "ICH Q1B light exposure",
+      "timepoints_weeks": [
+        1
+      ],
+      "catches": "photodegradation; run a wrapped control alongside or the result means nothing"
+    }
+  ],
+  "freeze_thaw": {
+    "cycles": 3,
+    "profile": "-10 C for 24 h, then 25 C for 24 h",
+    "catches": "emulsion coalescence and polymer syneresis that a steady 40 C hold will not reproduce"
+  },
+  "chemical_tests": [
+    {
+      "test": "active assay",
+      "method": "HPLC where available, titrimetry where not",
+      "note": "the headline number, and the one that passes while the product fails"
+    },
+    {
+      "test": "pH",
+      "method": "calibrated meter, 25 C, stated",
+      "note": "drifts before anything else does; a 0.3 unit move on a salicylic serum changes how much free acid is present"
+    },
+    {
+      "test": "preservative efficacy",
+      "method": "challenge test, USP <51> style, at time zero and at the end",
+      "note": "a preservative system can be consumed by the formula rather than by organisms"
+    }
+  ],
+  "physical_tests": [
+    {
+      "test": "appearance and colour",
+      "method": "against a retained time-zero sample, not from memory",
+      "note": "browning on an ascorbic acid formula is the assay telling you early"
+    },
+    {
+      "test": "viscosity",
+      "method": "same spindle, same speed, same temperature",
+      "note": "carbomer gels thin out with electrolyte and with time"
+    },
+    {
+      "test": "phase separation",
+      "method": "visual, plus centrifugation at time zero",
+      "note": "creaming is reversible, coalescence is not"
+    },
+    {
+      "test": "odour",
+      "method": "panel, blind against the retain",
+      "note": "the first complaint a consumer actually makes"
+    }
+  ],
+  "degradation_routes_to_watch": [
+    "Ascorbic Acid: oxidation",
+    "Ascorbic Acid: hydrolysis above its pKa",
+    "Ascorbic Acid: photodegradation",
+    "Niacinamide: hydrolysis to nicotinic acid"
+  ],
+  "what_failure_looks_like": [
+    "Ascorbic Acid oxidation shows as yellow to brown discolouration, then loss of assay",
+    "Ascorbic Acid hydrolysis above its pKa shows as assay drop with no colour change at first",
+    "Ascorbic Acid photodegradation shows as faster browning in a window-tested sample",
+    "Niacinamide hydrolysis to nicotinic acid shows as transient flushing on application; nicotinic acid is a vasodilator"
+  ],
+  "rule_of_thumb": {
+    "12_weeks_at_40c_approximates_months_at_25c": 7.8,
+    "caveat": "Arrhenius doubling per 10 K. An approximation that holds while one mechanism dominates, and fails when a second one takes over -- which is the case that matters. Real-time data is what supports a claim."
+  }
+}

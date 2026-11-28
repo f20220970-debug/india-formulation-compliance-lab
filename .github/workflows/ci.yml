@@ -1,0 +1,23 @@
+name: ci
+on:
+  push: {branches: [main]}
+  pull_request:
+  workflow_dispatch:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Registry coverage
+        run: python -m src.registry
+      - name: Check every formulation in both markets
+        run: python -m src.check
+      - name: Export divergence
+        run: python -m src.divergence
+      - name: Dossiers and stability
+        run: python -m src.dossier && python -m src.stability
+      - name: Tests
+        run: pytest -q

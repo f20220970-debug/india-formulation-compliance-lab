@@ -1,0 +1,510 @@
+{
+  "coverage": {
+    "ingredients_in_registry": 24,
+    "with_an_india_rule": 19,
+    "with_an_eu_rule": 5,
+    "rules_marked_unverified": 5,
+    "is4707_real_sizes": {
+      "part_1_colourants_2020": 154,
+      "part_2_prohibited_2025": 1614,
+      "part_2_restricted_2025": 313,
+      "part_3_preservatives_2025": 53,
+      "part_4_uv_filters_2022": 29
+    },
+    "share_of_is4707_restricted_covered": 0.0607,
+    "caveat": "This is a worked method on a verified slice, not a compliance database. Every number traces to a cited edition; anything I could not source is marked UNVERIFIED rather than guessed."
+  },
+  "sources": {
+    "IS4707-2": "IS 4707 (Part 2): 2025, Annex A (prohibited) and Annex B (restricted). Mandatory from 9 February 2026.",
+    "IS4707-3": "IS 4707 (Part 3): 2025, permitted preservatives.",
+    "IS4707-4": "IS 4707 (Part 4): 2022, permitted UV filters.",
+    "EU-2024/996": "Commission Regulation (EU) 2024/996 of 3 April 2024, amending Annex III of Regulation (EC) No 1223/2009.",
+    "UNVERIFIED": "No limit found in the sources checked. Not a statement that none exists -- the full standard must be read."
+  },
+  "ingredients": {
+    "salicylic acid": {
+      "inci": "Salicylic Acid",
+      "function": "keratolytic / BHA exfoliant",
+      "india": [
+        {
+          "max_pct": 3.0,
+          "categories": [
+            "rinse_off_hair"
+          ],
+          "note": "rinse-off hair products",
+          "source": "IS4707-2"
+        },
+        {
+          "max_pct": 0.5,
+          "categories": [
+            "body_lotion"
+          ],
+          "note": "0.5% limit newly added in the 2025 edition; also eyeshadow, mascara, eyeliner, lipstick, roll-on deodorant",
+          "source": "IS4707-2"
+        },
+        {
+          "max_pct": 2.0,
+          "categories": null,
+          "note": "all other products",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": [
+        3.0,
+        4.0
+      ],
+      "ph_note": "pKa approx 2.97, so the free acid dominates below pH 4; formulating much above that trades efficacy for comfort"
+    },
+    "thioglycolic acid": {
+      "inci": "Thioglycolic Acid",
+      "function": "reducing agent, hair waving",
+      "india": [
+        {
+          "max_pct": 11.0,
+          "categories": null,
+          "note": "eyelash waving, professional use only",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "p-phenylenediamine": {
+      "inci": "p-Phenylenediamine",
+      "function": "oxidative hair dye coupler",
+      "india": [
+        {
+          "max_pct": 2.0,
+          "categories": null,
+          "note": "after mixing; reduced from 4% in the 2017 edition. Eyelash colouring newly permitted at 2%",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "methylphenylenediamine": {
+      "inci": "Methylphenylenediamine",
+      "function": "hair dye intermediate",
+      "india": [
+        {
+          "max_pct": 5.0,
+          "categories": null,
+          "note": "reduced from 10% in the 2017 edition",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "dichloromethane": {
+      "inci": "Dichloromethane",
+      "function": "solvent",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "removed from the restricted list in the 2025 edition, which leaves no permitted use",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "boric acid": {
+      "inci": "Boric Acid",
+      "function": "buffer / antiseptic",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "removed from the restricted list in the 2025 edition, which leaves no permitted use",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "sodium borate": {
+      "inci": "Sodium Borate",
+      "function": "buffer",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "removed from the restricted list in the 2025 edition, which leaves no permitted use",
+          "source": "IS4707-2"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "methylparaben": {
+      "inci": "Methylparaben",
+      "function": "preservative",
+      "india": [
+        {
+          "max_pct": 0.4,
+          "categories": null,
+          "note": "individually; 0.8% for parabens in total",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "ethylparaben": {
+      "inci": "Ethylparaben",
+      "function": "preservative",
+      "india": [
+        {
+          "max_pct": 0.4,
+          "categories": null,
+          "note": "individually; 0.8% for parabens in total",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "propylparaben": {
+      "inci": "Propylparaben",
+      "function": "preservative",
+      "india": [
+        {
+          "max_pct": 0.14,
+          "categories": null,
+          "note": "butyl- and propylparaben combined; banned in leave-on nappy-area products for under-threes",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "butylparaben": {
+      "inci": "Butylparaben",
+      "function": "preservative",
+      "india": [
+        {
+          "max_pct": 0.14,
+          "categories": null,
+          "note": "butyl- and propylparaben combined; banned in leave-on nappy-area products for under-threes",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "methylisothiazolinone": {
+      "inci": "Methylisothiazolinone",
+      "function": "preservative",
+      "india": [
+        {
+          "max_pct": 0.0015,
+          "categories": [
+            "rinse_off_hair"
+          ],
+          "note": "rinse-off only; cut from 0.01% in the 2017 edition",
+          "source": "IS4707-3"
+        },
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "not permitted in leave-on products",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "polyaminopropyl biguanide": {
+      "inci": "Polyaminopropyl Biguanide",
+      "function": "preservative",
+      "india": [
+        {
+          "max_pct": 0.1,
+          "categories": null,
+          "note": "cut from 0.3%; warning required where the product may be inhaled",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "climbazole": {
+      "inci": "Climbazole",
+      "function": "antifungal / anti-dandruff",
+      "india": [
+        {
+          "max_pct": 0.5,
+          "categories": [
+            "rinse_off_hair"
+          ],
+          "note": "rinse-off shampoo only",
+          "source": "IS4707-3"
+        },
+        {
+          "max_pct": 0.2,
+          "categories": null,
+          "note": "leave-on products",
+          "source": "IS4707-3"
+        }
+      ],
+      "eu": [],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "retinol": {
+      "inci": "Retinol",
+      "function": "retinoid",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "no limit found in the sources checked",
+          "source": "UNVERIFIED"
+        }
+      ],
+      "eu": [
+        {
+          "max_pct": 0.05,
+          "categories": [
+            "body_lotion"
+          ],
+          "note": "0.05% retinol equivalent",
+          "source": "EU-2024/996"
+        },
+        {
+          "max_pct": 0.3,
+          "categories": null,
+          "note": "leave-on and rinse-off; label must read 'Contains Vitamin A. Consider your daily intake before use.'",
+          "source": "EU-2024/996"
+        }
+      ],
+      "ph_window": [
+        5.0,
+        6.5
+      ],
+      "ph_note": "degrades fast in acid; incompatible with a low-pH acid stage"
+    },
+    "retinyl acetate": {
+      "inci": "Retinyl Acetate",
+      "function": "retinoid",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "no limit found in the sources checked",
+          "source": "UNVERIFIED"
+        }
+      ],
+      "eu": [
+        {
+          "max_pct": 0.05,
+          "categories": [
+            "body_lotion"
+          ],
+          "note": "0.05% retinol equivalent",
+          "source": "EU-2024/996"
+        },
+        {
+          "max_pct": 0.3,
+          "categories": null,
+          "note": "leave-on and rinse-off; label must read 'Contains Vitamin A. Consider your daily intake before use.'",
+          "source": "EU-2024/996"
+        }
+      ],
+      "ph_window": [
+        5.0,
+        6.5
+      ],
+      "ph_note": "degrades fast in acid; incompatible with a low-pH acid stage"
+    },
+    "retinyl palmitate": {
+      "inci": "Retinyl Palmitate",
+      "function": "retinoid",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "no limit found in the sources checked",
+          "source": "UNVERIFIED"
+        }
+      ],
+      "eu": [
+        {
+          "max_pct": 0.05,
+          "categories": [
+            "body_lotion"
+          ],
+          "note": "0.05% retinol equivalent",
+          "source": "EU-2024/996"
+        },
+        {
+          "max_pct": 0.3,
+          "categories": null,
+          "note": "leave-on and rinse-off; label must read 'Contains Vitamin A. Consider your daily intake before use.'",
+          "source": "EU-2024/996"
+        }
+      ],
+      "ph_window": [
+        5.0,
+        6.5
+      ],
+      "ph_note": "degrades fast in acid; incompatible with a low-pH acid stage"
+    },
+    "alpha-arbutin": {
+      "inci": "Alpha-Arbutin",
+      "function": "tyrosinase inhibitor / brightener",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "no limit found in the sources checked",
+          "source": "UNVERIFIED"
+        }
+      ],
+      "eu": [
+        {
+          "max_pct": 2.0,
+          "categories": [
+            "face_cream",
+            "face_serum"
+          ],
+          "note": "face products",
+          "source": "EU-2024/996"
+        },
+        {
+          "max_pct": 0.5,
+          "categories": [
+            "body_lotion"
+          ],
+          "note": "body lotion",
+          "source": "EU-2024/996"
+        }
+      ],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "arbutin": {
+      "inci": "Arbutin",
+      "function": "tyrosinase inhibitor / brightener",
+      "india": [
+        {
+          "max_pct": null,
+          "categories": null,
+          "note": "no limit found in the sources checked",
+          "source": "UNVERIFIED"
+        }
+      ],
+      "eu": [
+        {
+          "max_pct": 7.0,
+          "categories": [
+            "face_cream",
+            "face_serum"
+          ],
+          "note": "face creams",
+          "source": "EU-2024/996"
+        }
+      ],
+      "ph_window": null,
+      "ph_note": ""
+    },
+    "niacinamide": {
+      "inci": "Niacinamide",
+      "function": "barrier support, sebum, pigmentation",
+      "india": [],
+      "eu": [],
+      "ph_window": [
+        5.0,
+        7.0
+      ],
+      "ph_note": "hydrolyses to nicotinic acid, a flushing agent, outside roughly pH 5-7; the niacinamide-plus-vitamin-C flushing claim comes from this, not from a redox reaction at normal temperatures"
+    },
+    "ascorbic acid": {
+      "inci": "Ascorbic Acid",
+      "function": "antioxidant, L-ascorbic acid",
+      "india": [],
+      "eu": [],
+      "ph_window": [
+        2.5,
+        3.5
+      ],
+      "ph_note": "needs pH below its first pKa of 4.2 to stay un-ionised and skin-permeable; above that it is both less stable and less absorbed"
+    },
+    "glycolic acid": {
+      "inci": "Glycolic Acid",
+      "function": "AHA exfoliant",
+      "india": [],
+      "eu": [],
+      "ph_window": [
+        3.2,
+        4.0
+      ],
+      "ph_note": "free-acid fraction drives both efficacy and sting"
+    },
+    "azelaic acid": {
+      "inci": "Azelaic Acid",
+      "function": "anti-inflammatory, pigmentation",
+      "india": [],
+      "eu": [],
+      "ph_window": [
+        4.5,
+        5.5
+      ],
+      "ph_note": "poorly soluble; suspension at 10-20% is a stability problem"
+    },
+    "phenoxyethanol": {
+      "inci": "Phenoxyethanol",
+      "function": "preservative",
+      "india": [],
+      "eu": [],
+      "ph_window": [
+        3.0,
+        10.0
+      ],
+      "ph_note": "broad pH tolerance, which is why it suits low-pH acid serums"
+    }
+  },
+  "incompatible_pairs": [
+    {
+      "a": "Ascorbic Acid",
+      "b": "Niacinamide",
+      "reason": "needs pH 2.5-3.5 against pH 5-7: no single pH suits both, so one of the two is always working outside its window"
+    },
+    {
+      "a": "Ascorbic Acid",
+      "b": "Retinol",
+      "reason": "same conflict: the acid stage degrades the retinoid"
+    },
+    {
+      "a": "Retinol",
+      "b": "Glycolic Acid",
+      "reason": "retinoid degrades below pH 5, and the irritation stacks"
+    },
+    {
+      "a": "Retinol",
+      "b": "Salicylic Acid",
+      "reason": "retinoid degrades below pH 5, and the irritation stacks"
+    },
+    {
+      "a": "Ascorbic Acid",
+      "b": "Glycolic Acid",
+      "reason": "compatible on pH, but the combined free-acid load is the usual cause of a sting complaint in a 'gentle' claim"
+    }
+  ]
+}
